@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "playertracker",
+  "version": "1.0.0",
+  "name": "Player Tracker",
+  "description": "Client-side tracker for loaded players.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.playertracker.PlayerTracker"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
